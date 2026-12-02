@@ -1,7 +1,5 @@
 # frd
 
-A Faraday cage for AI coding agents.
-
 frd runs Claude Code (other agents later) inside a bubblewrap sandbox,
 so the agent sees only what you allow: no SSH keys, no tokens, no stray `.env` files,
 and optionally no network beyond an allowlist.
