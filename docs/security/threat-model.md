@@ -11,8 +11,7 @@ Everything the agent reads goes into the model context and is sent to the
 model provider. Reading a file is the same as sending it.
 
 frd confines the whole agent process tree with kernel mechanisms (namespaces,
-seccomp, later Landlock). Restrictions apply to every child process. The agent
-keeps the user's UID, but it can only touch what frd makes visible.
+seccomp, later Landlock). Restrictions apply to every child process.
 
 ## Main goal
 
@@ -96,4 +95,3 @@ The user and files in `~/.config/frd` are trusted.
   user's decision and is dropped on any change to the file.
 - Damage inside paths the user made writable cannot be prevented, only limited
   by configuration.
-
